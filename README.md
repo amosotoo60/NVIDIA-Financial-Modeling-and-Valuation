@@ -70,4 +70,4 @@ This is an academic project. Valuation estimates reflect the model's assumptions
 ## Author
 
 **Amos Otoo**, MSc Finance, Western Michigan University
-[LinkedIn](https://www.linkedin.com/in/amos-otoo) · [Portfolio](https://amosotoo60.github.io/portfolio/)
+[LinkedIn](https://www.linkedin.com/in/amos-otoo-317ba2191/) · [Portfolio](https://amosotoo60.github.io/portfolio/)
